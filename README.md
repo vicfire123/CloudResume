@@ -7,6 +7,7 @@ A one page resume hosted on Azure Static Web Apps and deployed by GitHub Actions
 | Path | Purpose |
 |---|---|
 | `index.html`, `style.css`, `theme.js`, `favicon.svg` | The site. No build step, no framework. `theme.js` only handles the light and dark toggle. |
+| `og-image.png` | Social preview image, 1200x630. |
 | `404.html` | Custom not found page. |
 | `staticwebapp.config.json` | Security headers, the 404 override, and rules that keep repo only files off the public site. |
 | `infra/main.bicep` | Bicep definition of the Static Web App. Reference only, not run by CI. |
