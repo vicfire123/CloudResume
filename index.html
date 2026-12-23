@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Baez | Resume</title>
+    <meta name="description" content="Resume of Victor Baez, Azure Cloud Specialist focused on Microsoft Entra ID, Microsoft 365, and Microsoft Intune. Microsoft Certified: Azure Administrator Associate (AZ-104).">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Victor Baez">
+    <meta property="og:title" content="Victor Baez | Azure Cloud Specialist">
+    <meta property="og:description" content="Resume of Victor Baez, Azure Cloud Specialist focused on Microsoft Entra ID, Microsoft 365, and Microsoft Intune. Microsoft Certified: Azure Administrator Associate (AZ-104).">
+    <meta property="profile:first_name" content="Victor">
+    <meta property="profile:last_name" content="Baez">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="resume-container">
+
+        <header class="resume-header">
+            <h1>Victor Baez</h1>
+            <p class="subtitle">Azure Cloud Specialist | Microsoft Entra ID and Identity</p>
+            <div class="contact-info">
+                <span><a href="https://www.linkedin.com/in/victor-baez-a855931a0" target="_blank" rel="noopener">LinkedIn</a></span> |
+                <span><a href="https://github.com/vicfire123" target="_blank" rel="noopener">GitHub</a></span>
+            </div>
+        </header>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>
+                Cloud specialist and IT operations administrator with 5+ years in enterprise IT, focused on Microsoft Entra ID,
+                Microsoft 365, and Microsoft Intune. Hands on with Multi Factor Authentication (MFA), user provisioning, access
+                management, and device lifecycle, plus Azure Backup and Recovery Services and cost optimization. PowerShell
+                scripting and automation for report only audits of identity, backup coverage, and cost. Microsoft Certified:
+                Azure Administrator Associate (AZ-104).
+            </p>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+
+            <article class="job">
+                <div class="job-header">
+                    <h3>Azure Cloud Specialist</h3>
+                    <span class="company-location">GZA GeoEnvironmental | Bedford, NH</span>
+                    <span class="date">09/2026 to Present</span>
+                </div>
+                <ul>
+                    <li>Audited Microsoft Entra ID app registrations and enterprise applications for expired secrets and certificates (28 findings across 23 apps); deactivated 12 unused or stale applications and removed expired credentials.</li>
+                    <li>Ran a report only PowerShell Azure waste scan and found 7 unattached Premium disks; verified $622.71/month in Azure Cost Management and deleted the disks.</li>
+                    <li>Audited VM backup coverage and closed the gap: enabled Azure Backup on 16 unprotected VMs, raising coverage from 11 to 27 of 31 VMs, and verified the first recovery points landed. Configured a Recovery Services vault backup policy protecting a SQL Managed Instance.</li>
+                    <li>Delivered a reserved instance program from cost analysis: 10 reservations, about $21,700/yr in projected savings at 100% utilization since purchase.</li>
+                    <li>Built a report only PowerShell cost delta report (actuals vs. forecast, per service); the first run explained a combined +$77.26 (+0.6%) change and isolated Azure Storage (+$441.85) as the largest mover.</li>
+                    <li>Set up Azure Service Health monitoring and alerting for all services, regions, and event types with a shared action group.</li>
+                    <li>Deployed two virtual machines from a compiled ARM template (JSON) through the Azure portal custom template deployment.</li>
+                    <li>Wrote a report only PowerShell audit of storage account backup coverage, distinguishing vault protected accounts from those on native protection only.</li>
+                </ul>
+            </article>
+
+            <article class="job">
+                <div class="job-header">
+                    <h3>IT Operations &amp; Systems Specialist</h3>
+                    <span class="company-location">GZA GeoEnvironmental | Bedford, NH</span>
+                    <span class="date">09/2023 to 09/2026</span>
+                </div>
+                <ul>
+                    <li>Supported an Intune mobile rollout of 100 devices, helping users enroll and resolve setup issues.</li>
+                    <li>Helped drive a company wide MFA enrollment push by guiding users through registration and resolving access problems.</li>
+                    <li>Reworked daily support workflows, cutting average ticket resolution time by 15%.</li>
+                </ul>
+            </article>
+
+            <article class="job">
+                <div class="job-header">
+                    <h3>End User Services L2 (Contract)</h3>
+                    <span class="company-location">ZOLL Medical Corporation | Chelmsford, MA</span>
+                    <span class="date">08/2022 to 06/2023</span>
+                </div>
+                <ul>
+                    <li>Administered Active Directory and Azure AD user access, reset MFA, and enrolled corporate devices in MDM.</li>
+                    <li>Resolved Tier II issues across Windows, Microsoft 365, OneDrive, SharePoint, and corporate endpoints.</li>
+                </ul>
+            </article>
+
+            <article class="job">
+                <div class="job-header">
+                    <h3>Systems Support Specialist (Contract)</h3>
+                    <span class="company-location">Tufts Medicine | Lowell, MA</span>
+                    <span class="date">11/2021 to 08/2022</span>
+                </div>
+                <ul>
+                    <li>Supported the Epic EHR transition, resolving endpoint and infrastructure dependencies during a migration from on premises to AWS.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article class="project">
+                <h3>Azure and M365 Automation Toolkit (PowerShell)</h3>
+                <p>PowerShell scripts that audit Azure and Microsoft 365 for waste, backup coverage, cost, and security drift: orphaned resource scanning, VM and storage backup coverage, cost delta reporting, Entra ID security, app secret and certificate expiry, stale Intune devices, and unused M365 licenses. Includes a helpdesk toolbox of batch and PowerShell utilities. Built on the Az and Microsoft Graph modules, with WhatIf and Confirm safeguards on anything destructive.</p>
+            </article>
+
+            <article class="project">
+                <h3><a href="https://app.vbaez.dev" target="_blank" rel="noopener">ATS Pro</a> | Resume Scanning SaaS</h3>
+                <p>Production freemium SaaS on Azure Static Web Apps with a custom domain. Node.js API with Clerk authentication, live Stripe payments, and Anthropic API integration for AI resume scoring, cover letter generation, and headline optimization. Rate limiting across scan, AI, and checkout endpoints.</p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Identity and endpoint:</strong> Microsoft Entra ID, app registrations and enterprise applications, Conditional Access, MFA, SSO, RBAC, Active Directory, Microsoft 365, Microsoft Intune</li>
+                <li><strong>Azure:</strong> Virtual machines, Azure Backup, Recovery Services, SQL Managed Instance, Azure Cost Management, reservations, Azure Service Health, ARM templates</li>
+                <li><strong>Automation:</strong> PowerShell, Microsoft Graph, Bash, Git and GitHub</li>
+                <li><strong>Systems and deployment:</strong> Windows, Ubuntu Server, Docker and Docker Compose, nginx, SSH, PXE, OSD, MDT</li>
+                <li><strong>Support platforms:</strong> ServiceNow, ManageEngine</li>
+            </ul>
+        </section>
+
+        <section id="education-certs">
+            <h2>Education &amp; Certifications</h2>
+            <div class="education-grid">
+                <article class="cert">
+                    <h3>Microsoft Certified: Azure Administrator Associate (AZ-104)</h3>
+                    <p>Issued: 06/2026</p>
+                </article>
+
+                <article class="cert">
+                    <h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3>
+                    <p>Issued: 02/2026</p>
+                </article>
+
+                <article class="cert">
+                    <h3>Microsoft Certified: Identity and Access Administrator Associate (SC-300)</h3>
+                    <p>In progress, exam target: Mar 2027</p>
+                </article>
+
+                <article class="degree">
+                    <h3>Middlesex Community College | Lowell, MA</h3>
+                    <p>A.S. Information Technology (05/2020)</p>
+                    <p>Academic certificate in Cybersecurity Principles | 3.7 GPA</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
